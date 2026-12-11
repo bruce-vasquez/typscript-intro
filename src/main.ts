@@ -3,10 +3,14 @@ import heroImg from './assets/hero.png'
 import typescriptLogo from './assets/typescript.svg'
 import viteLogo from './assets/vite.svg'
 import { setupCounter } from './counter.ts'
-import { charmander } from './bases/03-classes.ts'
+//import { charmander } from './bases/03-classes.ts'
 //import { bulbasaur, pokemons } from './bases/02-objects.ts'
 
 // import {name, age} from './bases/01-types.ts'
+
+// import { charmander } from './bases/04-injection'
+// import { charmander } from './bases/05-decorators'
+import { charmander } from './bases/06-decorators2'
 
 document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
 <section id="center">
